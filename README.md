@@ -38,7 +38,7 @@ currently_exploring:
   - Building scalable web apps with Next.js + Express
   - Experimenting with AI and Machine Learning
   - Sharing insights via personal blog
-  - Currently learning GoLang
+  - Currently learning Cyber Sec
   - Exploring Prisma ORM with PostgreSQL
 
 tech_stack: node.js · typescript · react · next.js · golang · prisma
