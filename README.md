@@ -29,7 +29,7 @@ name: Ferta Junindi
 location: Indonesia 🇮🇩
 current_job: Full Stack Developer
 fields_of_interest:
-  - Web Development
+  - Software Engineer
   - Artificial Intelligence
   - Netwrok Administrator
   - Cyber Security
