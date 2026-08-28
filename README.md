@@ -1,155 +1,116 @@
 <div align="center">
 
-![header](https://readme-typing-svg.demolab.com?font=Fira+Code&size=13&pause=1000&color=F7C59F&center=true&vCenter=true&width=435&lines=Full+Stack+Developer+%7C+AI+%26+ML+Enthusiast)
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&pause=1000&color=F7C59F&center=true&vCenter=true&width=620&lines=Hi%2C+I%27m+Ferta+Junindi+%F0%9F%91%8B;Full+Stack+Developer;AI+%26+Machine+Learning+Enthusiast;Building+scalable+and+secure+web+apps" alt="Typing intro" />
 
-# Ferta Junindi
+# Ferta Junindi (MyMrshll)
 
-![Profile Views](https://komarev.com/ghpvc/?username=mymrshll&label=PROFILE+VIEWS&color=ff6b35&style=for-the-badge)
+[![Profile Views](https://komarev.com/ghpvc/?username=mymrshll&label=PROFILE+VIEWS&color=ff6b35&style=for-the-badge)](https://github.com/MyMrshll)
 [![GitHub followers](https://img.shields.io/github/followers/mymrshll?label=FOLLOWERS&style=for-the-badge&color=f7c59f&labelColor=1a1a2e)](https://github.com/mymrshll)
+[![Portfolio](https://img.shields.io/badge/Portfolio-fertajunindi.my.id-000000?style=for-the-badge&logo=google-chrome&logoColor=white)](https://fertajunindi.my.id)
 
-> *"Some code can change the world"*
+> *"Some code can change the world."*
 
-[![Twitter](https://img.shields.io/badge/Twitter-%231DA1F2.svg?style=for-the-badge&logo=Twitter&logoColor=white)](https://twitter.com/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/)
-[![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?style=for-the-badge&logo=YouTube&logoColor=white)](https://youtube.com/fertajunindi)
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://instagram.com/fertajunindi)
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?style=for-the-badge&logo=Facebook&logoColor=white)](https://facebook.com/)
-
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:fertajunindi23@gmail.com)
-[![Website](https://img.shields.io/badge/Website-000000?style=for-the-badge&logo=About.me&logoColor=white)](https://fertajunindi.my.id)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:fertajunindi23@gmail.com)
 [![Blog](https://img.shields.io/badge/Blog-FF5722?style=for-the-badge&logo=blogger&logoColor=white)](https://blog.fertajunindi.my.id)
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://instagram.com/fertajunindi)
+[![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?style=for-the-badge&logo=YouTube&logoColor=white)](https://youtube.com/fertajunindi)
 
 </div>
 
 ---
 
-## 🚀 About Mee
+## 👨‍💻 About Me
+
 ```yaml
 name: Ferta Junindi
 location: Indonesia 🇮🇩
-current_job: Full Stack Developer
-fields_of_interest:
-  - Software Engineer
-  - Artificial Intelligence
-  - Netwrok Administrator
+role: Full Stack Developer
+focus:
+  - Web Development
+  - Backend Engineering
+  - AI / Machine Learning
   - Cyber Security
-
-currently_exploring:
-  - Building scalable web apps with Next.js + Express
-  - Experimenting with AI and Machine Learning
-  - Sharing insights via personal blog
-  - Currently learning Cyber Sec
-  - Exploring Prisma ORM with PostgreSQL
-
-tech_stack: node.js · typescript · react · next.js · golang · prisma
-
-fun_fact: I spend ~8 hours a day coding 💻
 ```
 
----
+<details>
+<summary><b>⚡ Current Focus (click to expand)</b></summary>
+<br />
 
-## 🌟 Highlights
+- 🔭 **Currently working on:** scalable web applications with Next.js + Express
+- 🌱 **Currently learning:** Go, Prisma ORM, PostgreSQL, and secure backend architecture
+- 💬 **Ask me about:** JavaScript/TypeScript, React, Node.js, API design, and developer workflow
+- ✍️ **Writing:** development notes and project updates on my personal blog
 
-- 🏔️ **Arctic Code Vault Contributor**
-- 🏗️ Building scalable web apps with **Next.js + Express**
-- 📝 Sharing insights via personal blog
-- 📘 Currently learning **GoLang**
-- 🤖 Experimenting with **AI and Machine Learning**
-- 📬 Reach me: [@mymrshll](https://github.com/mymrshll)
-- ⚡ Fun fact: Coding **12 hours/day, 5 days/week**
+</details>
 
 ---
 
 ## 🛠️ Tech Stack
 
-### 💬 Languages
-![JavaScript](https://img.shields.io/badge/JavaScript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![TypeScript](https://img.shields.io/badge/TypeScript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![Go](https://img.shields.io/badge/Go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![Dart](https://img.shields.io/badge/Dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
+### Languages
+![JavaScript](https://img.shields.io/badge/JavaScript-%23323330.svg?style=flat-square&logo=javascript&logoColor=%23F7DF1E)
+![TypeScript](https://img.shields.io/badge/TypeScript-%23007ACC.svg?style=flat-square&logo=typescript&logoColor=white)
+![Go](https://img.shields.io/badge/Go-%2300ADD8.svg?style=flat-square&logo=go&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=ffdd54)
 
-### 🔧 Backend
-![NodeJS](https://img.shields.io/badge/Node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB)
-![Go](https://img.shields.io/badge/Go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white)
-![Django](https://img.shields.io/badge/Django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)
+### Frontend
+![Next JS](https://img.shields.io/badge/Next.js-black?style=flat-square&logo=next.js&logoColor=white)
+![React](https://img.shields.io/badge/React-%2320232a.svg?style=flat-square&logo=react&logoColor=%2361DAFB)
+![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-%2338B2AC.svg?style=flat-square&logo=tailwind-css&logoColor=white)
 
-### 🎨 Frontend
-![Next JS](https://img.shields.io/badge/Next.js-black?style=for-the-badge&logo=next.js&logoColor=white)
-![React](https://img.shields.io/badge/React-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![Vue.js](https://img.shields.io/badge/Vue.js-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-%23563D7C.svg?style=for-the-badge&logo=bootstrap&logoColor=white)
+### Backend & Data
+![NodeJS](https://img.shields.io/badge/Node.js-6DA55F?style=flat-square&logo=node.js&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-%23404d59.svg?style=flat-square&logo=express&logoColor=%2361DAFB)
+![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=flat-square&logo=fastapi)
+![Django](https://img.shields.io/badge/Django-%23092E20.svg?style=flat-square&logo=django&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-%23316192.svg?style=flat-square&logo=postgresql&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-3982CE?style=flat-square&logo=Prisma&logoColor=white)
 
-### 📱 Mobile
-![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white)
-
-### 🗄️ Database & DevOps
-![Postgres](https://img.shields.io/badge/PostgreSQL-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-3982CE?style=for-the-badge&logo=Prisma&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-
-### 🤖 AI & Machine Learning
-![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white)
-![Google Colab](https://img.shields.io/badge/Google%20Colab-%23F9A825.svg?style=for-the-badge&logo=googlecolab&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white)
-
-### 🧰 IDE & Tools
-![VS Code](https://img.shields.io/badge/VS%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Sublime Text](https://img.shields.io/badge/Sublime_Text-%23575757.svg?style=for-the-badge&logo=sublime-text&logoColor=important)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
+### Dev Tools
+![Docker](https://img.shields.io/badge/Docker-%230db7ed.svg?style=flat-square&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-%23F05033.svg?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?style=flat-square&logo=github&logoColor=white)
 
 ---
 
-## 📊 GitHub Stats
+## 📊 GitHub Insights
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com/?user=mymrshll&theme=radical&hide_border=true" width="48%" alt="GitHub streak" />
+  <img src="https://github-readme-stats.vercel.app/api?username=mymrshll&show_icons=true&theme=radical&hide_border=true" width="48%" alt="GitHub stats" />
+</div>
+
+<details>
+<summary><b>🏆 Trophies & Contribution Graph (click to expand)</b></summary>
+<br />
+
+<div align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=mymrshll&theme=radical&no-frame=true&no-bg=true&margin-w=6" alt="GitHub trophies" />
+  <br />
+  <br />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mymrshll&bg_color=141321&color=A9FEF7&line=626069&point=F8D847&area=true&hide_border=true" alt="Activity graph" />
+</div>
+
+</details>
+
+---
+
+## 🤝 Let’s Connect
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com/?user=mymrshll&theme=radical&hide_border=true" width="48%" />
+[![GitHub](https://img.shields.io/badge/GitHub-MyMrshll-181717?style=for-the-badge&logo=github)](https://github.com/mymrshll)
+[![Website](https://img.shields.io/badge/Website-Visit-000000?style=for-the-badge&logo=About.me&logoColor=white)](https://fertajunindi.my.id)
+[![Blog](https://img.shields.io/badge/Blog-Read%20Posts-FF5722?style=for-the-badge&logo=blogger&logoColor=white)](https://blog.fertajunindi.my.id)
+[![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:fertajunindi23@gmail.com)
 
 </div>
 
----
-
-## 🏆 GitHub Trophies
-
 <div align="center">
 
-![Trophies](https://github-profile-trophy.vercel.app/?username=mymrshll&theme=radical&no-frame=true&no-bg=true&margin-w=4)
+### 🚀 Open to collaboration on impactful web and AI projects.
 
-</div>
-
----
-
-## 📈 Contribution Graph
-
-<div align="center">
-
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=mymrshll&bg_color=141321&color=A9FEF7&line=626069&point=F8D847&area=true&hide_border=true)
-
-</div>
-
----
-
-<div align="center">
-
-### 💬 Random Dev Quote
-![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
----
-
-*⭐ If you find my projects useful, consider giving them a star!*
-
-![footer](https://readme-typing-svg.demolab.com?font=Fira+Code&size=12&pause=2000&color=FF6B35&center=true&vCenter=true&width=435&lines=Thanks+for+visiting+my+profile!+%F0%9F%94%A5)
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=12&pause=2000&color=FF6B35&center=true&vCenter=true&width=500&lines=Thanks+for+visiting+my+profile!+%F0%9F%94%A5" alt="Footer typing" />
 
 </div>
