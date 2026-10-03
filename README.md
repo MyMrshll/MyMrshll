@@ -9,11 +9,12 @@
 </a>
 
 <p align="center">
-  <a href="https://github.com/nuanscape"><b>🏢 Nuanscape Agency</b></a> •
-  <a href="https://www.nuanscape.tech"><b>🌐 Official Website</b></a> •
+  <a href="https://fertajunindi.my.id"><b>🌐 Personal Portfolio</b></a> •
+  <a href="https://www.nuanscape.tech"><b>🏢 Nuanscape Agency</b></a> •
   <a href="#-get-in-touch--contact"><b>💬 Direct Contact</b></a>
 </p>
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-fertajunindi.my.id-ff9800?style=for-the-badge&logo=google-chrome&logoColor=white)](https://fertajunindi.my.id)
 [![Co-Founder](https://img.shields.io/badge/Role-Co--Founder%20%26%20Lead%20Backend-1a1a2e?style=for-the-badge&logo=open-access&logoColor=white)](https://github.com/nuanscape)
 [![Nuanscape GitHub](https://img.shields.io/badge/Company-@nuanscape-4a6fa5?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nuanscape)
 [![SLA Response](https://img.shields.io/badge/SLA%20Response-%3C%202%20Hours-81c784?style=for-the-badge&logo=clock&logoColor=white)](#-get-in-touch--contact)
@@ -33,6 +34,8 @@ I specialize in architecting high-throughput distributed systems, resilient REST
 developer: Ferta Junindi (@mymrshll)
 role: Co-Founder & Lead Backend Architect
 company: Nuanscape (Software Agency & Technology Partner)
+portfolio_website: "https://fertajunindi.my.id"
+company_website: "https://www.nuanscape.tech"
 location: Aceh, Indonesia 🇮🇩
 contact_phone: "+62 853-6280-2143"
 official_email: "fertajunindi23@gmail.com | nuanscape@gmail.com"
@@ -94,6 +97,7 @@ At **Nuanscape**, we help businesses, startups, and enterprises design and build
 
 | Platform / Channel | Detail & Direct Link |
 | :--- | :--- |
+| 🌐 **Personal Portfolio** | [**fertajunindi.my.id**](https://fertajunindi.my.id) |
 | 📱 **WhatsApp (Direct)** | [**+62 853-6280-2143**](https://wa.me/6285362802143) |
 | ✉️ **Email (Personal)** | [`fertajunindi23@gmail.com`](mailto:fertajunindi23@gmail.com) |
 | 🏢 **Email (Company)** | [`nuanscape@gmail.com`](mailto:nuanscape@gmail.com) |
