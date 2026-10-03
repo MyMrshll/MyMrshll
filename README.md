@@ -1,155 +1,118 @@
 <div align="center">
 
-![header](https://readme-typing-svg.demolab.com?font=Fira+Code&size=13&pause=1000&color=F7C59F&center=true&vCenter=true&width=435&lines=Full+Stack+Developer+%7C+AI+%26+ML+Enthusiast)
+<!-- Capsule Render Wave Banner Header -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=1a1a2e&height=220&section=header&text=Ferta%20Junindi&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%" alt="Ferta Junindi Header" />
 
-# Ferta Junindi
+<!-- Typing SVG Headline -->
+<a href="https://github.com/nuanscape">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&pause=1000&color=81C784&center=true&vCenter=true&width=750&lines=Co-Founder+%26+Lead+Backend+Architect+%40+Nuanscape;Distributed+Systems+%7C+Database+Architecture+%7C+Cloud;Node.js+%7C+Go+%7C+Python+%7C+PostgreSQL+%7C+Redis+%7C+Docker;Human-Led.+AI-Assisted.+Technology-Driven." alt="Typing Headline" />
+</a>
 
-![Profile Views](https://komarev.com/ghpvc/?username=mymrshll&label=PROFILE+VIEWS&color=ff6b35&style=for-the-badge)
-[![GitHub followers](https://img.shields.io/github/followers/mymrshll?label=FOLLOWERS&style=for-the-badge&color=f7c59f&labelColor=1a1a2e)](https://github.com/mymrshll)
+<p align="center">
+  <a href="https://github.com/nuanscape"><b>🏢 Nuanscape Agency</b></a> •
+  <a href="https://www.nuanscape.tech"><b>🌐 Official Website</b></a> •
+  <a href="#-get-in-touch--contact"><b>💬 Direct Contact</b></a>
+</p>
 
-> *"Some code can change the world"*
-
-[![Twitter](https://img.shields.io/badge/Twitter-%231DA1F2.svg?style=for-the-badge&logo=Twitter&logoColor=white)](https://twitter.com/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/)
-[![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?style=for-the-badge&logo=YouTube&logoColor=white)](https://youtube.com/fertajunindi)
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://instagram.com/fertajunindi)
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?style=for-the-badge&logo=Facebook&logoColor=white)](https://facebook.com/)
-
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:fertajunindi23@gmail.com)
-[![Website](https://img.shields.io/badge/Website-000000?style=for-the-badge&logo=About.me&logoColor=white)](https://fertajunindi.my.id)
-[![Blog](https://img.shields.io/badge/Blog-FF5722?style=for-the-badge&logo=blogger&logoColor=white)](https://blog.fertajunindi.my.id)
+[![Co-Founder](https://img.shields.io/badge/Role-Co--Founder%20%26%20Lead%20Backend-1a1a2e?style=for-the-badge&logo=open-access&logoColor=white)](https://github.com/nuanscape)
+[![Nuanscape GitHub](https://img.shields.io/badge/Company-@nuanscape-4a6fa5?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nuanscape)
+[![SLA Response](https://img.shields.io/badge/SLA%20Response-%3C%202%20Hours-81c784?style=for-the-badge&logo=clock&logoColor=white)](#-get-in-touch--contact)
+[![Location](https://img.shields.io/badge/Location-Aceh%2C%20Indonesia%20%F0%9F%87%AE%F0%9F%87%AE-ff9800?style=for-the-badge&logo=google-maps&logoColor=white)](#-get-in-touch--contact)
 
 </div>
 
 ---
 
-## 🚀 About Mee
+## 👨💻 About Me
+
+Hi there! I'm **Ferta Junindi** (`@mymrshll`), **Co-Founder & Lead Backend & System Architect** at **[Nuanscape](https://github.com/nuanscape)** — a software development agency and technology partner based in Aceh, Indonesia.
+
+I specialize in architecting high-throughput distributed systems, resilient REST & GraphQL APIs, microservices, and AI-accelerated server infrastructures. I believe in **Human-Led engineering** backed by AI efficiency and robust system security.
+
 ```yaml
-name: Ferta Junindi
-location: Indonesia 🇮🇩
-current_job: Full Stack Developer
-fields_of_interest:
-  - Software Engineer
-  - Artificial Intelligence
-  - Netwrok Administrator
-  - Cyber Security
-
-currently_exploring:
-  - Building scalable web apps with Next.js + Express
-  - Experimenting with AI and Machine Learning
-  - Sharing insights via personal blog
-  - Currently learning Cyber Sec
-  - Exploring Prisma ORM with PostgreSQL
-
-tech_stack: node.js · typescript · react · next.js · golang · prisma
-
-fun_fact: I spend ~8 hours a day coding 💻
+developer: Ferta Junindi (@mymrshll)
+role: Co-Founder & Lead Backend Architect
+company: Nuanscape (Software Agency & Technology Partner)
+location: Aceh, Indonesia 🇮🇩
+contact_phone: "+62 853-6280-2143"
+official_email: "fertajunindi23@gmail.com | nuanscape@gmail.com"
+expertise:
+  - System Architecture & High-Performance Microservices
+  - Relational & NoSQL Database Optimization (PostgreSQL, Redis, Prisma)
+  - AI Engineering Acceleration (RAG Systems, LLM Integrations)
+  - Secure API Development (REST, GraphQL, RBAC, OAuth2/JWT)
+  - Cloud Infrastructure & Staging Deployment (Docker, Nginx, CI/CD)
+motto: "Escape the norm, Enter the Nuanscape."
 ```
 
 ---
 
-## 🌟 Highlights
+## 🏢 Co-Founder @ Nuanscape
 
-- 🏔️ **Arctic Code Vault Contributor**
-- 🏗️ Building scalable web apps with **Next.js + Express**
-- 📝 Sharing insights via personal blog
-- 📘 Currently learning **GoLang**
-- 🤖 Experimenting with **AI and Machine Learning**
-- 📬 Reach me: [@mymrshll](https://github.com/mymrshll)
-- ⚡ Fun fact: Coding **12 hours/day, 5 days/week**
+At **Nuanscape**, we help businesses, startups, and enterprises design and build production-ready digital products:
+
+- 🌐 **Company GitHub**: [@nuanscape](https://github.com/nuanscape)
+- 📄 **Official Company Profile**: [Nuanscape Repository & Documents](https://github.com/nuanscape/nuanscape)
+- 🌐 **Official Website**: [www.nuanscape.tech](https://www.nuanscape.tech)
 
 ---
 
-## 🛠️ Tech Stack
-
-### 💬 Languages
-![JavaScript](https://img.shields.io/badge/JavaScript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![TypeScript](https://img.shields.io/badge/TypeScript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![Go](https://img.shields.io/badge/Go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![Dart](https://img.shields.io/badge/Dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-
-### 🔧 Backend
-![NodeJS](https://img.shields.io/badge/Node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB)
-![Go](https://img.shields.io/badge/Go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white)
-![Django](https://img.shields.io/badge/Django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)
-
-### 🎨 Frontend
-![Next JS](https://img.shields.io/badge/Next.js-black?style=for-the-badge&logo=next.js&logoColor=white)
-![React](https://img.shields.io/badge/React-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![Vue.js](https://img.shields.io/badge/Vue.js-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-%23563D7C.svg?style=for-the-badge&logo=bootstrap&logoColor=white)
-
-### 📱 Mobile
-![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white)
-
-### 🗄️ Database & DevOps
-![Postgres](https://img.shields.io/badge/PostgreSQL-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-3982CE?style=for-the-badge&logo=Prisma&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-
-### 🤖 AI & Machine Learning
-![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white)
-![Google Colab](https://img.shields.io/badge/Google%20Colab-%23F9A825.svg?style=for-the-badge&logo=googlecolab&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white)
-
-### 🧰 IDE & Tools
-![VS Code](https://img.shields.io/badge/VS%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Sublime Text](https://img.shields.io/badge/Sublime_Text-%23575757.svg?style=for-the-badge&logo=sublime-text&logoColor=important)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
-
----
-
-## 📊 GitHub Stats
+## 🛠️ Tech Stack & Engineering Toolkit
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com/?user=mymrshll&theme=radical&hide_border=true" width="48%" />
+| Area | Technologies & Tools |
+| :--- | :--- |
+| **Backend & Microservices** | ![Node.js](https://img.shields.io/badge/Node.js-43853D?style=flat-square&logo=node.js&logoColor=white) ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white) ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) |
+| **Databases & Caching** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) |
+| **DevOps & Cloud** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white) |
+| **AI Acceleration** | ![RAG Architecture](https://img.shields.io/badge/AI-RAG%20Architecture-1A1A2E?style=flat-square&logo=openai) ![OpenAI API](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white) ![LangChain](https://img.shields.io/badge/LangChain-121212?style=flat-square) ![Python Scripting](https://img.shields.io/badge/Automation-Python-3776AB?style=flat-square) |
+| **Frontend Integration** | ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white) |
 
 </div>
 
 ---
 
-## 🏆 GitHub Trophies
+## 📊 GitHub Analytics & Commit Activity
 
 <div align="center">
 
-![Trophies](https://github-profile-trophy.vercel.app/?username=mymrshll&theme=radical&no-frame=true&no-bg=true&margin-w=4)
+<img src="https://github-readme-stats.vercel.app/api?username=mymrshll&show_icons=true&theme=tokyonight&hide_border=true&title_color=81c784&text_color=cbd5e1&bg_color=1a1a2e" width="48%" alt="Ferta's GitHub Stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mymrshll&layout=compact&theme=tokyonight&hide_border=true&title_color=81c784&text_color=cbd5e1&bg_color=1a1a2e" width="48%" alt="Ferta's Top Languages" />
+
+<br />
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=mymrshll&theme=tokyonight&hide_border=true&background=1a1a2e&ring=81c784&fire=61afef" width="98%" alt="Ferta's Streak Stats" />
 
 </div>
 
 ---
 
-## 📈 Contribution Graph
+## 📞 Get In Touch & Contact
 
 <div align="center">
 
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=mymrshll&bg_color=141321&color=A9FEF7&line=626069&point=F8D847&area=true&hide_border=true)
+| Platform / Channel | Detail & Direct Link |
+| :--- | :--- |
+| 📱 **WhatsApp (Direct)** | [**+62 853-6280-2143**](https://wa.me/6285362802143) |
+| ✉️ **Email (Personal)** | [`fertajunindi23@gmail.com`](mailto:fertajunindi23@gmail.com) |
+| 🏢 **Email (Company)** | [`nuanscape@gmail.com`](mailto:nuanscape@gmail.com) |
+| 🌐 **Company Website** | [www.nuanscape.tech](https://www.nuanscape.tech) |
+| 🐙 **Company GitHub** | [@nuanscape](https://github.com/nuanscape) |
+| 📍 **Location** | Aceh, Indonesia 🇮🇩 |
 
 </div>
 
----
+<br />
 
 <div align="center">
 
-### 💬 Random Dev Quote
-![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+> *"Human-Led. AI-Assisted. Technology-Driven."*
 
----
+**Ferta Junindi** — Co-Founder & Lead Backend Architect @ **Nuanscape**  
+*Escape the norm, Enter the Nuanscape.*
 
-*⭐ If you find my projects useful, consider giving them a star!*
-
-![footer](https://readme-typing-svg.demolab.com?font=Fira+Code&size=12&pause=2000&color=FF6B35&center=true&vCenter=true&width=435&lines=Thanks+for+visiting+my+profile!+%F0%9F%94%A5)
+<!-- Capsule Render Footer Wave -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=1a1a2e&height=120&section=footer" width="100%" alt="Footer Wave" />
 
 </div>
